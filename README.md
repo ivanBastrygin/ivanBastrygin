@@ -1,6 +1,6 @@
 <div align="center">
 
-**Русский** | [English](en.md)
+**Русский** | [English](README.en.md)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
